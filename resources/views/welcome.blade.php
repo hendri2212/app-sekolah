@@ -30,7 +30,7 @@
 <body>
 
     <!-- Top Bar -->
-    <div class="bg-dark text-white py-2">
+    <!-- <div class="bg-dark text-white py-2">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-md-6 text-center text-md-start">
@@ -44,7 +44,7 @@
                 </div>
             </div>
         </div>
-    </div>
+    </div> -->
 
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top shadow">
