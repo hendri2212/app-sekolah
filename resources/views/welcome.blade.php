@@ -29,23 +29,6 @@
 </head>
 <body>
 
-    <!-- Top Bar -->
-    <!-- <div class="bg-dark text-white py-2">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-md-6 text-center text-md-start">
-                    <small><i class="bi bi-geo-alt-fill"></i>Jl. Berangas Km. 3.5 Desa Sigam, Kotabaru - Kalimantan Selatan</small>
-                </div>
-                <div class="col-md-6 text-center text-md-end">
-                    <small>
-                        <i class="bi bi-telephone-fill"></i> (08....) | 
-                        <i class="bi bi-envelope-fill"></i> info@mtsn2kotabaru.sch.id
-                    </small>
-                </div>
-            </div>
-        </div>
-    </div> -->
-
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top shadow">
         <div class="container">
@@ -110,7 +93,7 @@
                     </li>
                     @if($spmbMenuEnabled ?? true)
                         <li class="nav-item">
-                            <a class="nav-link {{ Request::is('ppdb*') ? 'active' : '' }}" href="{{ url('/ppdb') }}">SPMB 2025</a>
+                            <a class="nav-link {{ Request::is('ppdb*') ? 'active' : '' }}" href="{{ url('/ppdb') }}">Informasi PPDB</a>
                         </li>
                     @endif
                     <li class="nav-item">
@@ -213,7 +196,7 @@
                         <div class="col-6">
                             <ul class="list-unstyled text-white-50">
                                 @if($spmbMenuEnabled ?? true)
-                                    <li class="mb-2"><a href="{{ url('/ppdb') }}" class="text-white-50 text-decoration-none">PPDB 2025</a></li>
+                                    <li class="mb-2"><a href="{{ url('/ppdb') }}" class="text-white-50 text-decoration-none">Informasi 2025</a></li>
                                 @endif
                                 <li class="mb-2"><a href="{{ url('/kontak') }}" class="text-white-50 text-decoration-none">Kontak</a></li>
                                 <li class="mb-2"><a href="{{ url('/kesiswaan') }}#galeri-kegiatan" class="text-white-50 text-decoration-none">Galeri</a></li>
