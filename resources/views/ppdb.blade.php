@@ -6,11 +6,8 @@
     <!-- Page Header -->
     <section class="page-header">
         <div class="container text-center">
-            <span class="badge bg-success rounded-pill px-3 py-2 fw-semibold mb-3 d-inline-block">
-                <i class="bi bi-check-circle-fill"></i> Pendaftaran Dibuka
-            </span>
-            <h1 class="display-4 fw-bold mb-3">PPDB / SPMB 2025</h1>
-            <p class="lead mb-0">Penerimaan Peserta Didik Baru MTS Negeri 2 Kotabaru Tahun Ajaran 2025/2026</p>
+            <h1 class="display-4 fw-bold mb-3">Informasi PPDB</h1>
+            <p class="lead mb-0">Semua Informasi Seputar Penerimaan Peserta Didik Baru di MTS Negeri 2 Kotabaru</p>
             <nav aria-label="breadcrumb" class="mt-3">
                 <ol class="breadcrumb justify-content-center">
                     <li class="breadcrumb-item"><a href="{{ url('/') }}" class="text-white">Beranda</a></li>

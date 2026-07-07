@@ -399,7 +399,7 @@
                     <a href="{{ url('/ppdb') }}" class="card text-center text-decoration-none border-0 shadow-sm h-100">
                         <div class="card-body">
                             <i class="bi bi-person-plus fs-2 text-success mb-2 d-block"></i>
-                            <span class="fw-bold">PPDB 2025</span>
+                            <span class="fw-bold">Informasi PPDB</span>
                         </div>
                     </a>
                 </div>

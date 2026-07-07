@@ -46,7 +46,7 @@
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-8">
-                    <h1 class="display-4 fw-bold mb-3">Selamat Datang di Website Resmi MTS Negeri 2 Kotabaru</h1>
+                    <h1 class="display-4 fw-bold mb-3 ">Selamat Datang di Website Resmi MTS Negeri 2 Kotabaru</h1>
                     <p class="lead mb-4">Mewujudkan generasi unggul, berkarakter, berprestasi, dan berakhlakul karimah</p>
                     <div class="d-flex gap-3 flex-wrap">
                         <a href="{{ url('ppdb') }}" class="btn btn-warning btn-lg">
